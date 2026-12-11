@@ -1,0 +1,25 @@
+package DAY1;
+import java.util.Scanner;
+import java.util.Arrays;
+
+
+public class UserInput {
+
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int size=0;
+		System.out.println("Enter Size of Array:");
+		size=sc.nextInt();
+		int[] arr=new int[size];
+		for(int i=0; i< size; i++)
+		{
+			System.out.println("Enter element"+" "+ i);
+			arr[i]=sc.nextInt();
+		}
+		System.out.println(Arrays.toString(arr));
+		sc.close();
+		
+
+	}
+
+}
